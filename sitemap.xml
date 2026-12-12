@@ -2,57 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://abt-sa.com/</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/blog/</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://abt-sa.com/blog/aqd-muqawil-adhm-jeddah.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abt-sa.com/blog/khatawat-tanfeeth-mashroo-muqawalat.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/blog/tarkeeb-porcelain-seramik-arar.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/blog/tashtibat-fanadiq-arar.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/blog/tarkeeb-dakt-takyif-wa-anzimat-itfa-hariq.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/blog/maayir-al-aamal-al-inshaiya-lilmabani.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abt-sa.com/muqawil-tashtibat-jeddah.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://abt-sa.com/muqawil-khrasana-wa-bina-jeddah.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/en/</loc>
@@ -62,38 +56,68 @@
   </url>
   <url>
     <loc>https://abt-sa.com/en/blog/</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/en/blog/khatawat-tanfeeth-mashroo-muqawalat.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/en/blog/tarkeeb-porcelain-seramik-arar.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/en/blog/tashtibat-fanadiq-arar.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/en/blog/tarkeeb-dakt-takyif-wa-anzimat-itfa-hariq.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://abt-sa.com/en/blog/maayir-al-aamal-al-inshaiya-lilmabani.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abt-sa.com/muqawil-aam-jeddah.html</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://abt-sa.com/muqawil-bina-fellal-jeddah.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://abt-sa.com/muqawil-khrasana-wa-bina-jeddah.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abt-sa.com/muqawil-tashtibat-jeddah.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abt-sa.com/arar-finishing/</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
